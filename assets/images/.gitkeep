@@ -1,0 +1,16 @@
+# Assets Images
+
+This directory contains images for the Smart Disease Diet & Nutrition Advisor application.
+
+## Placeholder Images
+
+To add custom images:
+1. Add image files to this folder (PNG, JPG, SVG)
+2. Reference them in the code as: `assets/images/your-image.png`
+
+## Recommended Image Sizes
+
+- Disease icons: 512x512px
+- Food images: 400x300px
+- Hero background: 1920x1080px
+

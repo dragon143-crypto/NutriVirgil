@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Disease Details - DietAdvisor</title>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="disease-page">
+    <!-- Navigation -->
+    <nav class="navbar navbar-scrolled" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-shield-virus icon-pulse glow"></i>
+                <span class="gradient-text bounce">NutriVigil</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="index.html#diseases" class="nav-link">Diseases</a></li>
+                <li><a href="index.html#how-it-works" class="nav-link">How It Works</a></li>
+                <li><a href="index.html#compare" class="nav-link">Compare</a></li>
+            </ul>
+            <div class="nav-toggle" id="nav-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Disease Header -->
+    <header class="disease-header" id="disease-header">
+        <div class="container">
+            <div class="disease-header-content">
+                <a href="index.html" class="back-btn">
+                    <i class="fas fa-arrow-left"></i> Back to Home
+                </a>
+                <div class="disease-title-section">
+                    <div class="disease-icon" id="disease-icon">
+                        <i class="fas fa-heartbeat"></i>
+                    </div>
+                    <div>
+            <h1 class="disease-title gradient-text" id="disease-title">Loading...</h1>
+                        <p class="disease-subtitle" id="disease-subtitle"></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="disease-content">
+        <div class="container">
+            <!-- Overview Section -->
+            <section class="detail-section" id="overview-section">
+                <h2 class="section-heading">
+                    <i class="fas fa-info-circle"></i> Disease Overview
+                </h2>
+                <div class="overview-card" id="overview-card">
+                    <!-- Overview content will be rendered here -->
+                </div>
+            </section>
+
+            <!-- Precautions Section -->
+            <section class="detail-section" id="precautions-section">
+                <h2 class="section-heading">
+                    <i class="fas fa-shield-alt"></i> Precautions to Follow
+                </h2>
+<div class="precautions-slider stagger-children" id="precautions-grid">
+                    <!-- Premium precautions carousel will be dynamically rendered -->
+                </div>
+            </section>
+
+            <!-- Required Nutrients Section -->
+            <section class="detail-section" id="nutrients-section">
+                <h2 class="section-heading">
+                    <i class="fas fa-leaf"></i> Required Nutrients
+                </h2>
+                <p class="section-desc">Essential nutrients needed for managing this condition</p>
+<div class="nutrients-grid stagger-children" id="nutrients-grid">
+                    <!-- Nutrients with progress bars will be dynamically rendered -->
+                </div>
+            </section>
+
+            <!-- Recommended Foods Section -->
+            <section class="detail-section" id="foods-section">
+                <h2 class="section-heading">
+                    <i class="fas fa-check-circle"></i> Recommended Foods
+                </h2>
+                <p class="section-desc">Foods that help manage and improve your condition</p>
+<div class="food-gallery foods-grid" id="foods-grid">
+                    <!-- Recommended foods gallery will be dynamically rendered -->
+                </div>
+            </section>
+
+            <!-- Foods to Avoid Section -->
+            <section class="detail-section" id="avoid-section">
+                <h2 class="section-heading">
+                    <i class="fas fa-times-circle"></i> Foods to Avoid
+                </h2>
+                <p class="section-desc">Foods that may worsen your condition</p>
+                <div class="avoid-grid" id="avoid-grid">
+                    <!-- Foods to avoid will be dynamically rendered -->
+                </div>
+            </section>
+
+            <!-- Daily Meal Plan Section -->
+            <section class="detail-section" id="mealplan-section">
+                <h2 class="section-heading">
+                    <i class="fas fa-utensils"></i> Sample Daily Meal Plan
+                </h2>
+                <p class="section-desc">A balanced diet plan for better health management</p>
+<div class="mealplan-tabs-container" id="mealplan-container">
+                    <!-- Interactive meal plan tabs will be dynamically rendered -->
+                </div>
+            </section>
+
+            <!-- Nutrition Chart Section -->
+            <section class="detail-section" id="chart-section">
+                <h2 class="section-heading">
+                    <i class="fas fa-chart-pie"></i> Nutrition Distribution
+                </h2>
+                <p class="section-desc">Visual representation of key nutrients importance</p>
+                <div class="chart-container">
+                    <div class="chart-wrapper">
+                        <canvas id="nutrientChart"></canvas>
+                    </div>
+                    <div class="chart-legend" id="chart-legend">
+                        <!-- Legend will be rendered here -->
+                    </div>
+                </div>
+            </section>
+
+            <!-- Nutrition Insights Section -->
+            <section class="detail-section" id="insights-section">
+                <h2 class="section-heading">
+                    <i class="fas fa-lightbulb"></i> Nutrition Insights
+                </h2>
+                <p class="section-desc">Understanding why each nutrient matters</p>
+                <div class="insights-container" id="insights-container">
+                    <!-- Insights will be dynamically rendered -->
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <i class="fas fa-shield-virus glow"></i>
+                    <span class="gradient-text">NutriVigil</span>
+                </div>
+                <p class="footer-text">Your personal nutrition guide for better health</p>
+                <div class="footer-social">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Smart Disease Diet & Nutrition Advisor. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript Files -->
+    <script src="js/data.js"></script>
+    <script src="js/search.js"></script>
+    <script src="js/renderer.js"></script>
+    <script src="js/app.js"></script>
+    <script>
+        // Load disease details on page load
+        document.addEventListener('DOMContentLoaded', function() {
+            const urlParams = new URLSearchParams(window.location.search);
+            const diseaseId = urlParams.get('id');
+            
+            if (diseaseId) {
+                loadDiseaseDetails(diseaseId);
+            } else {
+                window.location.href = 'index.html';
+            }
+        });
+    </script>
+</body>
+</html>
+

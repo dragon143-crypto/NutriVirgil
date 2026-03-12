@@ -1,0 +1,12 @@
+# Assets Icons
+
+This directory contains custom icons for the application.
+
+## Note
+
+The application uses Font Awesome icons via CDN, so no local icon files are required. 
+
+If you want to add custom SVG icons:
+1. Add SVG files to this folder
+2. Reference them in the code as: `assets/icons/your-icon.svg`
+
