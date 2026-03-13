@@ -97,11 +97,7 @@ const Renderer = (function() {
         foodsGrid.innerHTML = disease.recommendedFoods.map((food, index) => `
             <div class="food-gallery-item fade-up food-card" style="animation-delay: ${index * 0.1}s">
                 <div class="food-image">
-                    <i class="fas ${food.icon} fa-3x"></i>
-                </div>
-                <div class="food-gallery-overlay">
-                    <h4>${food.name}</h4>
-                    <p>${food.benefit}</p>
+                    <img src="assets/images/${food.slug || food.name.toLowerCase().replace(/&/g, '').replace(/\\s+/g, '-').replace(/[^a-z0-9-]/g, '')}.png" alt="${food.name}" onerror="this.style.display='none'; this.parentNode.innerHTML='<i class=\"fas ${food.icon} fa-3x\"></i>'">
                 </div>
                 <div class="food-content">
                     <h4>${food.name}</h4>

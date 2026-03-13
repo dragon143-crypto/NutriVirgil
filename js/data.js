@@ -28,11 +28,11 @@ const diseaseData = {
             { name: 'Zinc', icon: 'fa-shield-alt', benefit: 'Plays role in insulin storage and secretion' }
         ],
         recommendedFoods: [
-            { name: 'Leafy Greens', icon: 'fa-leaf', benefit: 'Low in calories and carbs, rich in nutrients' },
-            { name: 'Greek Yogurt', icon: 'fa-ice-cream', benefit: 'High protein, low glycemic index' },
-            { name: 'Salmon', icon: 'fa-fish', benefit: 'Omega-3 rich, supports heart health' },
-            { name: 'Quinoa', icon: 'fa-seedling', benefit: 'Complete protein with low glycemic index' },
-            { name: 'Berries', icon: 'fa-apple-alt', benefit: 'Antioxidants help reduce inflammation' },
+{ name: 'Leafy Greens', slug: 'leafy-greens', icon: 'fa-leaf', benefit: 'Low in calories and carbs, rich in nutrients' },
+{ name: 'Greek Yogurt', slug: 'greek-yogurt', icon: 'fa-ice-cream', benefit: 'High protein, low glycemic index' },
+{ name: 'Salmon', slug: 'salmon', icon: 'fa-fish', benefit: 'Omega-3 rich, supports heart health' },
+{ name: 'Quinoa', slug: 'quinoa', icon: 'fa-seedling', benefit: 'Complete protein with low glycemic index' },
+{ name: 'Berries', slug: 'berries', icon: 'fa-apple-alt', benefit: 'Antioxidants help reduce inflammation' },
             { name: 'Sweet Potatoes', icon: 'fa-carrot', benefit: 'Complex carbs with fiber' },
             { name: 'Beans', icon: 'fa-seedling', benefit: 'High fiber and protein' },
             { name: 'Nuts', icon: 'fa-cookie', benefit: 'Healthy fats and protein' }
